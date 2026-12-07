@@ -1,0 +1,25 @@
+{
+  "version": "2.2-preview.1",
+  "model_id": "Qwen/Qwen3-VL-4B-Instruct",
+  "model_revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+  "budget_tokenizer_id": "Qwen/Qwen3.5-4B",
+  "budget_tokenizer_revision": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+  "encoder_id": "intfloat/multilingual-e5-small",
+  "encoder_revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "context_cap": 1800,
+  "semantic_cap": 650,
+  "vision_cap": 512,
+  "max_new_tokens": 32,
+  "retrieval_top_k": 40,
+  "fused_top_k": 20,
+  "rrf_weights": [
+    0.6,
+    0.4
+  ],
+  "rrf_constant": 20,
+  "parent_cap": 1,
+  "quantization": "NF4-double-FP16",
+  "encoder_device": "cuda",
+  "encoder_dtype": "float32",
+  "batch_size": 1
+}

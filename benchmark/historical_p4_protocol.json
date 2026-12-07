@@ -1,0 +1,53 @@
+{
+  "models": {
+    "qwen35": "Qwen/Qwen3.5-4B",
+    "qwen3vl": "Qwen/Qwen3-VL-4B-Instruct"
+  },
+  "revisions": {
+    "qwen35": "851bf6e806efd8d0a36b00ddf55e13ccb7b8cd0a",
+    "qwen3vl": "ebb281ec70b05090aa6165b016eac8ec08e71b17"
+  },
+  "packages": {
+    "transformers": "5.11.0",
+    "huggingface-hub": "1.33.0",
+    "tokenizers": "0.22.2",
+    "accelerate": "1.16.0",
+    "bitsandbytes": "0.50.2",
+    "pillow": "11.3.0",
+    "PyMuPDF": "2.2",
+    "safetensors": "0.8.0",
+    "hf-xet": "1.8.0"
+  },
+  "torch": "2.14.1+cu130",
+  "conditions": [
+    "G0",
+    "G1",
+    "G2",
+    "G3",
+    "G4",
+    "G5"
+  ],
+  "n": 252,
+  "context_cap": 1800,
+  "sem_cap": 650,
+  "vision_cap": 512,
+  "max_new": 32,
+  "top_k": 4,
+  "quantization": "NF4-double-FP16",
+  "do_sample": false,
+  "thinking_qwen35": false,
+  "input_hash": "eff394dbf8576b1a556f4974bdca337408974feffd6560b22b41c3d277fd017c",
+  "corpus_hashes": {
+    "K0_baseline": "4d799cdd19c77bf9e87d1aa63d078d0cb6836386a7d50859ed83dcc37b04b0fa",
+    "K1_body140": "4fb713b1071bd1615ba88949857c429c0afba48e3004dbe56b9ab7278161a952",
+    "D3": "1c0551739fef3e5c115d6cc9527c5e2b61530b468dcc0a6b765c835da04897a0"
+  },
+  "replay_origins": {
+    "v22_p2_full_model_comparison_01_results.zip": "0e6b5866fb636be2e3fd4f175285e18e1f6b8025d6deff58bfcefd061c0eb4e4",
+    "v22_p3_chunking_01_results.zip": "348a4e946c3c1322a5f3da76d17e63011598c1a12987c232713a68880f342604"
+  },
+  "contexts_hash": "fbf9888d0e1e508b0aaeedcdf8390312d39905fbf641b8bb6fc937ab515902ab",
+  "prompt_hash": "df1a20d7d14da1273b74f63a168c179b6b67e57b9fbc9683ef131f1271f756dc",
+  "model_inputs_hash": "e46ad63da0876a6f90dcca05ea1800e10d613a25277a128380ca9a97042f5bb8",
+  "protocol_version": "p4-v1"
+}

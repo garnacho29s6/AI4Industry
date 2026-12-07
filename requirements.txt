@@ -1,0 +1,13 @@
+# Install a CUDA-compatible torch and torchvision separately (match target GPU/driver).
+# P4 generation environment pins from package_pins.json, excluding unused PDF tooling.
+transformers==5.11.0
+huggingface-hub==1.33.0
+tokenizers==0.22.2
+accelerate==1.16.0
+bitsandbytes==0.50.2
+Pillow==11.3.0
+safetensors==0.8.0
+hf-xet==1.8.0
+numpy==2.4.6
+sentencepiece
+einops

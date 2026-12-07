@@ -1,0 +1,14 @@
+test_context (__main__.Tests.test_context) ... ok
+test_empty_rankings (__main__.Tests.test_empty_rankings) ... ok
+test_fuse (__main__.Tests.test_fuse) ... ok
+test_image_geometry (__main__.Tests.test_image_geometry) ... ok
+test_index_cache_provenance (__main__.Tests.test_index_cache_provenance) ... ok
+test_kb_integrity (__main__.Tests.test_kb_integrity) ... ok
+test_no_gold (__main__.Tests.test_no_gold) ... ok
+test_parser (__main__.Tests.test_parser) ... ok
+test_release_config (__main__.Tests.test_release_config) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.527s
+
+OK

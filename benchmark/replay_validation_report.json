@@ -1,0 +1,20 @@
+{
+  "n": 252,
+  "counts": {
+    "text_bm25_exact": 252,
+    "semantic_bm25_exact": 252,
+    "text_rrf_exact": 252,
+    "semantic_rrf_exact": 252,
+    "mock_context_valid": 252,
+    "real_context_exact": 0,
+    "original_refactor_context_exact": 252,
+    "historical_correct": 228,
+    "historical_invalid": 1
+  },
+  "real_tokenizer_tested": false,
+  "original_context_source_tested": true,
+  "dense_rankings": "historical replay only",
+  "gpu_inference_tested": false,
+  "historical_accuracy": 0.9047619047619048,
+  "mismatches": []
+}
